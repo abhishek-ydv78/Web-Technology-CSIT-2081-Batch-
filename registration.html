@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables ,Fprms, and Semantics Elements</title>
+</head>
+<body>
+    <nav>
+        <a href="#table">Student Information Table</a>
+        <a href="#form">Student Registration Form</a>
+        <a href="#credits">Credit</a>
+    </nav><br>
+    <section id="table">
+    <h2 align="center"><b><u>Students Information Table</u></b></h2>
+    <table border="2" cellpadding="1" cellspacing="0.5" align="center">
+        <tr>
+            <th>SN</th>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Semester</th>
+            <th>Batch</th>
+            <th>College</th>
+
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Ram Thapa</td>
+            <td>BCA</td>
+            <td>Third</td>
+            <td>2082</td>
+            <td rowspan="5">Kathford International College</td>
+
+
+        </tr>
+         <tr>
+            <td>2</td>
+            <td>Gita Thapa</td>
+            <td>BCA</td>
+            <td>Third</td>
+            <td>2082</td>
+
+        </tr>
+         <tr>
+            <td>3</td>
+            <td>Aman Yadav</td>
+            <td>BCA</td>
+            <td>Seventh</td>
+            <td>2080</td>
+
+        </tr>
+         <tr>
+            <td>4</td>
+            <td>Roshu Magar</td>
+            <td>BSc CSIT</td>
+            <td>Fifth</td>
+            <td>2081</td>
+
+        </tr>
+         <tr>
+            <td>5</td>
+            <td>Raman Magar</td>
+            <td>BBM</td>
+            <td>Third</td>
+            <td>2082</td>
+
+        </tr>
+    </table>
+    <hr>
+    </section>
+
+    <section id="form">
+
+    <h2><b><u>Students Registration Form</u></b></h2>
+    <form action="">
+        <label for="fname">Name</label><br>
+        <input type="text" id="fname" name="fname" placeholder="Enter your Name">
+    <br>
+    <label for="email">Email</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter Your Email">
+        <br>
+        <label for="tel">Phone</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="Enter Your Phone Number">
+        <br>
+        <label for="date">Date Of Birth</label><br>
+    <input type="date" id="date" name="date" placeholder="Enter Your DOB">
+        <br>
+        <label for="hobbies">Hobbies</label><br>
+    <input type="checkbox" id="hobbies" name="hobbies" placeholder="Enter Your Hobbies">
+        <label for="reading">Reading</label>
+            <input type="checkbox" id="hobbies" name="hobbies" placeholder="Enter Your Hobbies">
+        <label for="sports">Sports</label>
+            <input type="checkbox" id="hobbies" name="hobbies" placeholder="Enter Your Hobbies">
+        <label for="music">Music</label>
+        <br>
+        <label for="gender">Gender</label><br>
+        <input type="radio" name="gender">Male
+        <input type="radio" name="gender">Female
+        <input type="radio" name="gender">Others <br>
+        <label for="course">Select Course</label><br>
+        <select id="course" name="course">
+            <option>BCA</option>
+            <option>BSc CSIT</option>
+            <option>BBM</option>
+            <option>BBA</option>
+        </select><br>
+        <label for="abt">About Yourself</label><br>
+        <textarea name="abt" id=""></textarea><br>
+         <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+
+
+        
+
+
+    </form>
+    <br>
+    <hr>
+    </section>
+    <footer id="credits">
+        By: Abhishek Yadav
+    </footer>
+
+</body>
+</html>
