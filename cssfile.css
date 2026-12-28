@@ -1,0 +1,77 @@
+h1, h2 {
+    margin-top: 0;
+}
+
+h2 {
+    color: #333;
+}
+
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    color: #333;
+
+}
+
+
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+nav {
+    background-color: #555;
+    padding: 12px;
+    text-align: center;
+}
+
+
+main {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #595a57;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+mark {
+    background-color: yellow;
+    padding: 3px;
+}
+
+audio, video {
+    max-width: 100%;
+    margin-top: 10px;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+

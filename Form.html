@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <h1>HTML Form by implementing all possible inpuut type</h1>
+
+    <form action="#" method="post">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter email"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone"><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" max="100"><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        Gender:
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="Female">Female</label>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+            <option>Select Course</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>BBS</option>
+            <option>BIT</option>
+            <option>BSc CSIT</option>
+        </select>
+        <br><br>
+        <label for="Subjects">Subjects:</label>
+        <input type="checkbox" id="html" name="subject" value="HTML">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="subject" value="CSS">
+        <label for="css">CSS</label>
+
+        <input type="checkbox" id="javascript" name="subject" value="JavaScript">
+        <label for="javascript">JavaScript</label>
+
+        <input type="checkbox" id="python" name="subject" value="Python">
+        <label for="python">Python</label>
+        <br><br>
+        <label for="uphoto">Upload photo</label>
+        <input type="file" accept=".jpg .png .jpeg"><br><br>
+        <label for="portfolio">Upload your Portfolio</label>
+        <input type="url" name="portfolio"><br>
+        <label for="aboutYourself">About Yourself</label><br>
+        <textarea name="aboutYourself" id="aboutYourself"></textarea>
+<br>
+        <button type="submit">Submit</button><br>
+
+    </form>
+    
+</body>
+</html>
