@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Introduction To HTML and Webpage Structure</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 10px;
+            padding: 10px;
+            background-color: brown;
+            background-size: cover;
+            background-position: center;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-size: 36px;
+            text-align: center;
+        }
+
+        @media screen and (max-width: 900px) {
+
+            body {
+                margin: 3px;
+                padding: 5px;
+                background-attachment: fixed;
+                background-color: aquamarine;
+            }
+
+            h1 {
+                font-size: 30px;
+                font-weight: bold;
+                font-style: italic;
+                color: blueviolet;
+            }
+
+        }
+
+        @media screen and (max-width: 480px) {
+
+            body {
+                margin: 5px;
+                padding: 8px;
+                background-attachment: scroll;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            img {
+                max-width: 100%;
+                height: auto;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <a href="#images">Go to Hobbies</a>
+
+    <h1>About Myself</h1>
+
+    <p>
+        My name is Abhishek Yadav. I currently live in KTM and study
+        in a college called Kathford located in Balkumari, Lalitpur.
+        I am pursuing my bachelors in BSc CSIT.
+    </p>
+
+    <br>
+
+    <h3><b><u>Academic Qualifications</u></b></h3>
+
+    <table border="1" cellpadding="10" cellspacing="0" width="100%">
+
+        <tr align="center">
+            <th>SN</th>
+            <th>Qualifications</th>
+            <th>Board</th>
+            <th>College</th>
+        </tr>
+
+        <tr align="center">
+            <td>1</td>
+            <td>Bachelors</td>
+            <td>TU</td>
+            <td>Kathford International College</td>
+        </tr>
+
+        <tr align="center">
+            <td>2</td>
+            <td>+2</td>
+            <td>NEB</td>
+            <td>Prasadi Academy</td>
+        </tr>
+
+        <tr align="center">
+            <td>3</td>
+            <td>SEE</td>
+            <td>NEB</td>
+            <td>Buddhanilkantha School</td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <h3><b><u>Learning Goals</u></b></h3>
+
+    <ol>
+        <li>HTML & CSS</li>
+        <li>Cyber Security</li>
+        <li>Data Science</li>
+    </ol>
+
+    <h3><b><u>Technical Skills</u></b></h3>
+
+    <table border="2" cellpadding="10">
+
+        <tr align="center">
+            <th>SN</th>
+            <th>Skills</th>
+            <th>Ratings</th>
+        </tr>
+
+        <tr align="center">
+            <td>1</td>
+            <td>HTML</td>
+            <td>8</td>
+        </tr>
+
+        <tr align="center">
+            <td>2</td>
+            <td>CSS</td>
+            <td>6</td>
+        </tr>
+
+        <tr align="center">
+            <td>3</td>
+            <td>SQL</td>
+            <td>8.5</td>
+        </tr>
+
+    </table>
+
+    <br>
+
+    <a href="https://www.chatgpt.com" target="_blank">
+        To know about them more.
+    </a>
+
+    <br><br>
+
+    <section id="images">
+
+        <h3><b><u>Hobbies</u></b></h3>
+
+        <ul>
+
+            <li>
+                Music
+                <br><br>
+                <img src="https://scontent.fktm17-1.fna.fbcdn.net/v/t39.30808-6/491350938_4219965858231247_275228688278532121_n.jpg"
+                     alt="Music" width="250" height="180">
+            </li>
+
+            <br>
+
+            <li>
+                Movies & Webseries
+                <br><br>
+                <img src="https://png.pngtree.com/element_our/png/20181113/clapperboard-film-logo-icon-design-template-vector-isolated-png_236642.jpg"
+                     alt="Movies and Webseries" width="250" height="180">
+            </li>
+
+            <br>
+
+            <li>
+                Football
+                <br><br>
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Leo_messi_barce_2005.jpg/500px-Leo_messi_barce_2005.jpg"
+                     alt="Football" width="250" height="180">
+            </li>
+
+            <br>
+
+            <li>
+                Memes
+                <br><br>
+                <img src="https://website-assets.supermeme.ai/marketing/topic-memes/v1/side-eye-memes/meme_side_eye_memes_a6cd74b75bc4/a6cd74b75bc4ead4b70d11cf1d683e589c8e0df90ab202826776eced4783873b/responsive-webp-q85-v1/w800-3f7f7f0796c603a13b15.webp"
+                     alt="Memes" width="250" height="180">
+            </li>
+
+        </ul>
+
+    </section>
+
+</body>
+</html>

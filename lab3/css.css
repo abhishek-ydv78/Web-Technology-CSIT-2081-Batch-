@@ -1,0 +1,47 @@
+body {
+    background-color: grey;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.content {
+    padding: 20px;
+    background-color: lightgrey;
+}
+
+#head {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav, footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section > p {
+    font-size: 18px;
+}
+
+#course li {
+    color: darkblue;
+    padding: 5px;
+}
+
+footer {
+    font-size: 16px;
+}
